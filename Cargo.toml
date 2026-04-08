@@ -1,0 +1,20 @@
+[package]
+name = "megastore_search"
+version = "1.0.0"
+edition = "2021"
+authors = ["MegaStore Dev Team"]
+description = "Sistema de Busca Otimizado para Catálogo de Produtos - MegaStore"
+license = "MIT"
+
+[[bin]]
+name = "megastore_search"
+path = "src/main.rs"
+
+[lib]
+name = "megastore_search"
+path = "src/lib.rs"
+
+[profile.release]
+opt-level = 3
+
+[dev-dependencies]
